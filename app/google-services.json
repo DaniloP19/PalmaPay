@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "883371798757",
+    "project_id": "palmapay-d2d45",
+    "storage_bucket": "palmapay-d2d45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883371798757:android:93326e5371584ea8c3240c",
+        "android_client_info": {
+          "package_name": "com.example.palmapay"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "883371798757-2dvhlsjtgdkpclhclac4vp6svc2b9er0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByVxfxN4At1vd-tCkSqUiJDPt5qskkLqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "883371798757-2dvhlsjtgdkpclhclac4vp6svc2b9er0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

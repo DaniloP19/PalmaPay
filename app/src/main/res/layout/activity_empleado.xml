@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#D8E1D0"
+    tools:context=".Empleado">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Creemos un nuevo empleado"
+        android:textSize="25sp"
+        android:textColor="#000"
+        android:textStyle="bold"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="40dp"
+         />
+
+    <EditText
+        android:id="@+id/NumCedula"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableStart="@drawable/cantidad_kilos"
+        android:drawablePadding="10dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="12dp"
+        android:background="@drawable/edittext_border"
+        android:hint="Cedula" />
+
+    <EditText
+        android:id="@+id/Nombres"
+        android:hint="Nombre"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="12dp"
+        android:drawableStart="@drawable/proveedor"
+        android:drawablePadding="10dp"
+        android:background="@drawable/edittext_border"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/Direccion"
+        android:hint="Dirección"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="12dp"
+        android:drawableStart="@drawable/casa"
+        android:drawablePadding="10dp"
+        android:background="@drawable/edittext_border"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/Telefono"
+        android:hint="Telefono"
+        android:layout_marginTop="20dp"
+        android:layout_marginHorizontal="12dp"
+        android:drawableStart="@drawable/telefono"
+        android:drawablePadding="10dp"
+        android:background="@drawable/edittext_border"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+
+    <Button
+        android:id="@+id/bootonCrearEmpleado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="140dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="120dp"
+        android:background="@drawable/button_iniciarsesion"
+        android:paddingHorizontal="12dp"
+        android:text="Crear Empleado" />
+
+</LinearLayout>

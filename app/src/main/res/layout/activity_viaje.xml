@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="#D8E1D0">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Agreguemos un nuevo viaje"
+        android:textSize="22sp"
+        android:layout_marginTop="30dp"
+        android:textStyle="bold"
+        android:textColor="#000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    <ImageView
+        android:id="@+id/imgViaje"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/img_viaje"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTitulo"
+        />
+
+    <!-- PROVEEDOR -->
+    <EditText
+        android:id="@+id/Proveedors"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Proveedor"
+        android:drawableStart="@drawable/proveedor"
+        android:drawablePadding="10dp"
+        app:layout_constraintTop_toBottomOf="@id/imgViaje"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edit_text_registro"/>
+
+    <!-- KILOS -->
+    <EditText
+        android:id="@+id/CanKilos"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Cantidad de kilos"
+        android:inputType="number"
+        android:drawableStart="@drawable/cantidad_kilos"
+        android:drawablePadding="10dp"
+        app:layout_constraintTop_toBottomOf="@id/Proveedors"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/edit_text_registro"/>
+
+    <!-- VALOR KILO -->
+    <EditText
+        android:id="@+id/ValKilo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Valor por kilo"
+        android:inputType="number"
+        android:drawableStart="@drawable/cantidad"
+        android:drawablePadding="10dp"
+        app:layout_constraintTop_toBottomOf="@id/CanKilos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/edit_text_registro"/>
+
+    <!--FECHA-->
+    <EditText
+        android:id="@+id/fechaViaje"
+        android:layout_width="0dp"
+        android:hint="Fecha Viaje"
+        android:focusable="false"
+        android:clickable="true"
+        android:drawableStart="@drawable/date"
+        android:drawablePadding="10dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ValKilo"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:layout_marginTop="15dp"
+        android:background="@drawable/edit_text_registro"/>
+
+    <!-- TEXTO -->
+    <TextView
+        android:id="@+id/txtSeleccion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Seleccione a los empleados que cargaron"
+        android:textStyle="bold"
+        android:textColor="#000"
+        app:layout_constraintTop_toBottomOf="@id/fechaViaje"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_margin="16dp"/>
+
+    <!--RECYCLERVIEW-->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerEmpleados"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/txtSeleccion"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+    <!--Total viaje-->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtTotal"
+        android:text="Total viaje: 0.0"
+        android:textStyle="bold"
+        android:textColor="#000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/recyclerEmpleados"
+        />
+
+    <!--Total por empleado-->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/txtTotalXEmpleado"
+        android:text="Total empleado: 0.0"
+        android:textStyle="bold"
+        android:textColor="#000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTotal"
+        />
+
+    <!-- BOTÓN -->
+    <Button
+        android:id="@+id/bootonAgregarViaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="104dp"
+        android:textStyle="bold"
+        android:text="Agregar Viaje"
+        app:layout_constraintTop_toBottomOf="@+id/txtTotalXEmpleado"
+
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="@drawable/button_iniciarsesion"
+        android:padding="12dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

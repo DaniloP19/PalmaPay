@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Inicio"
+    android:background="#D8E1D0">
+
+
+        <ImageView
+            android:id="@+id/logoInicio"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="30dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/palmapay" />
+
+
+
+    <ImageButton
+        android:id="@+id/fotoPerfil"
+        android:layout_marginTop="20dp"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="15dp"
+        android:scaleType="centerCrop"
+        android:layout_gravity="start"
+        android:padding="12dp"
+        android:background="@drawable/pictur_profile"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        >
+
+    <TextView
+        android:id="@+id/Titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:padding="8dp"
+        android:layout_marginTop="20dp"
+        android:textColor="#000"
+        android:text="Inicio"
+        android:textStyle="bold"
+        android:textSize="30sp"/>
+
+
+    <Button
+        android:id="@+id/botonEmpleado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/button_iniciarsesion"
+        android:layout_marginTop="30dp"
+        android:text="Agregar Empleado"
+        android:padding="12dp"
+        />
+
+
+    <Button
+        android:id="@+id/botonViaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/button_iniciarsesion"
+        android:layout_marginTop="20dp"
+        android:text="Agregar Viaje"
+        android:padding="12dp"/>
+
+
+
+    <Button
+        android:id="@+id/botonListaEmpleados"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/button_iniciarsesion"
+        android:layout_marginTop="20dp"
+        android:padding="12dp"
+        android:text="Abrir Lista de Empleados"/>
+
+
+
+    <Button
+        android:id="@+id/botonHistorialPagos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/button_iniciarsesion"
+        android:layout_marginTop="20dp"
+        android:padding="12dp"
+        android:text="Abrir Historial de Pagos"/>
+    </LinearLayout>
+
+
+
+
+
+
+</LinearLayout>
